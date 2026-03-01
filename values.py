@@ -1,0 +1,16 @@
+#measurement
+width=600
+height=600
+rows=3
+cols=3
+sqsize=width//cols
+line_width=15
+circ_width=15
+cross_width=20
+radius=sqsize//4
+offset=50
+#colors
+bg_color=(102,255,102)
+line_color=(0,153,0)
+cross_color=(255,0,0)
+circ_color=(102,255,255)
